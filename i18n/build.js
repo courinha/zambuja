@@ -276,7 +276,7 @@ function main() {
     const dict = fs.existsSync(dictFile) ? JSON.parse(fs.readFileSync(dictFile, 'utf8')) : {};
     const seen = new Set();
     const post = s => s
-      .replace(/(["'])pt-PT\1/g, JSON.stringify(L.loc))
+      .replace(/(?<!lang=)(["'])pt-PT\1/g, JSON.stringify(L.loc))   // não mexe em lang="pt-PT"/hreflang="pt-PT" (links para o português)
       .replace(/(["'])pt_PT\1/g, JSON.stringify(L.og))
       .replace(/href=(\\?["'])ar\1/g, `href=$1ar-${lang}$1`)
       .replace(/href=(\\?["'])\.\/\1/g, `href=$1/${lang}$1`)

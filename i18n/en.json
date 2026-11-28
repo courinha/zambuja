@@ -2323,5 +2323,27 @@
  ", a ": ", ",
  "° a ": "° in the ",
  "Voltar ao site": "Back to the site",
- "Início": "Home"
+ "Início": "Home",
+ "Maré alta": "High tide",
+ "Maré baixa": "Low tide",
+ "maré alta": "high tide",
+ "maré baixa": "low tide",
+ "Próxima maré alta": "Next high tide",
+ "Próxima maré baixa": "Next low tide",
+ "<p class=\"hc-big\"><b>{0}</b><span>{1}<small>daqui a {2}</small></span></p><p class=\"hc-l\">A {3}, {4} · coeficiente <b>{5}</b> <span class=\"u\">(20 a 120)</span></p>": {
+  "r": [
+   [
+    "<small>daqui a {2}</small>",
+    "<small>in {2}</small>"
+   ],
+   [
+    "<p class=\"hc-l\">A {3}, {4}",
+    "<p class=\"hc-l\">{3}, {4}"
+   ],
+   [
+    "coeficiente <b>{5}</b> <span class=\"u\">(20 a 120)</span>",
+    "coefficient <b>{5}</b> <span class=\"u\">(20 to 120)</span>"
+   ]
+  ]
+ }
 }

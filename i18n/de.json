@@ -2323,5 +2323,27 @@
  ", a ": ", ",
  "° a ": "° im ",
  "Voltar ao site": "Zurück zur Seite",
- "Início": "Startseite"
+ "Início": "Startseite",
+ "Maré alta": "Hochwasser",
+ "Maré baixa": "Niedrigwasser",
+ "maré alta": "Hochwasser",
+ "maré baixa": "Niedrigwasser",
+ "Próxima maré alta": "Nächstes Hochwasser",
+ "Próxima maré baixa": "Nächstes Niedrigwasser",
+ "<p class=\"hc-big\"><b>{0}</b><span>{1}<small>daqui a {2}</small></span></p><p class=\"hc-l\">A {3}, {4} · coeficiente <b>{5}</b> <span class=\"u\">(20 a 120)</span></p>": {
+  "r": [
+   [
+    "<small>daqui a {2}</small>",
+    "<small>in {2}</small>"
+   ],
+   [
+    "<p class=\"hc-l\">A {3}, {4}",
+    "<p class=\"hc-l\">{3}, {4}"
+   ],
+   [
+    "coeficiente <b>{5}</b> <span class=\"u\">(20 a 120)</span>",
+    "Koeffizient <b>{5}</b> <span class=\"u\">(20 bis 120)</span>"
+   ]
+  ]
+ }
 }

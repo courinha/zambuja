@@ -2323,5 +2323,27 @@
  ", a ": ", à ",
  "° a ": "° direction ",
  "Voltar ao site": "Retour au site",
- "Início": "Accueil"
+ "Início": "Accueil",
+ "Maré alta": "Pleine mer",
+ "Maré baixa": "Basse mer",
+ "maré alta": "pleine mer",
+ "maré baixa": "basse mer",
+ "Próxima maré alta": "Prochaine pleine mer",
+ "Próxima maré baixa": "Prochaine basse mer",
+ "<p class=\"hc-big\"><b>{0}</b><span>{1}<small>daqui a {2}</small></span></p><p class=\"hc-l\">A {3}, {4} · coeficiente <b>{5}</b> <span class=\"u\">(20 a 120)</span></p>": {
+  "r": [
+   [
+    "<small>daqui a {2}</small>",
+    "<small>dans {2}</small>"
+   ],
+   [
+    "<p class=\"hc-l\">A {3}, {4}",
+    "<p class=\"hc-l\">{3}, {4}"
+   ],
+   [
+    "coeficiente <b>{5}</b> <span class=\"u\">(20 a 120)</span>",
+    "coefficient <b>{5}</b> <span class=\"u\">(20 à 120)</span>"
+   ]
+  ]
+ }
 }

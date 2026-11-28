@@ -2318,5 +2318,10 @@
  "<a href=\"/\" hreflang=\"pt-PT\" lang=\"pt-PT\" data-l=\"pt\">Português<small>PT</small></a>": "<a href=\"/\" hreflang=\"pt-PT\" lang=\"pt-PT\" data-l=\"pt\">Português<small>PT</small></a>",
  "<a href=\"/de\" hreflang=\"de\" lang=\"de\" data-l=\"de\">Deutsch<small>DE</small></a>": "<a href=\"/de\" hreflang=\"de\" lang=\"de\" data-l=\"de\">Deutsch<small>DE</small></a>",
  "<a href=\"/fr\" hreflang=\"fr\" lang=\"fr\" data-l=\"fr\">Français<small>FR</small></a>": "<a href=\"/fr\" hreflang=\"fr\" lang=\"fr\" data-l=\"fr\">Français<small>FR</small></a>",
- "<a href=\"/\" hreflang=\"pt-PT\" lang=\"pt-PT\" data-l=\"pt\">Português</a><a href=\"/en\" hreflang=\"en\" lang=\"en\" data-l=\"en\">English</a><a href=\"/de\" hreflang=\"de\" lang=\"de\" data-l=\"de\">Deutsch</a><a href=\"/fr\" hreflang=\"fr\" lang=\"fr\" data-l=\"fr\">Français</a>": "<a href=\"/\" hreflang=\"pt-PT\" lang=\"pt-PT\" data-l=\"pt\">Português</a><a href=\"/en\" hreflang=\"en\" lang=\"en\" data-l=\"en\">English</a><a href=\"/de\" hreflang=\"de\" lang=\"de\" data-l=\"de\">Deutsch</a><a href=\"/fr\" hreflang=\"fr\" lang=\"fr\" data-l=\"fr\">Français</a>"
+ "<a href=\"/\" hreflang=\"pt-PT\" lang=\"pt-PT\" data-l=\"pt\">Português</a><a href=\"/en\" hreflang=\"en\" lang=\"en\" data-l=\"en\">English</a><a href=\"/de\" hreflang=\"de\" lang=\"de\" data-l=\"de\">Deutsch</a><a href=\"/fr\" hreflang=\"fr\" lang=\"fr\" data-l=\"fr\">Français</a>": "<a href=\"/\" hreflang=\"pt-PT\" lang=\"pt-PT\" data-l=\"pt\">Português</a><a href=\"/en\" hreflang=\"en\" lang=\"en\" data-l=\"en\">English</a><a href=\"/de\" hreflang=\"de\" lang=\"de\" data-l=\"de\">Deutsch</a><a href=\"/fr\" hreflang=\"fr\" lang=\"fr\" data-l=\"fr\">Français</a>",
+ "a ": "",
+ ", a ": ", à ",
+ "° a ": "° direction ",
+ "Voltar ao site": "Retour au site",
+ "Início": "Accueil"
 }

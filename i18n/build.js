@@ -45,14 +45,17 @@ const PALAVRAS = /^(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setem
 /* palavras portuguesas conhecidas: as dos textos já traduzidos e uma base fixa */
 const BASE = 'a o e de da do das dos em no na nos nas um uma com sem por para pelo pela ao aos à às até que se mais menos muito pouco já ainda só não sim hoje amanhã ontem agora dia dias noite tarde manhã madrugada hora horas mês ano alto alta baixo baixa meia cerca maré marés mar lua sol céu chuva vento pesca praia água ver abrir fechar melhor pior janela previsão aberto fechado nasce põe sobe desce subir descer próxima próximo ou'.split(' ');
 let CORPUS = new Set(BASE);
+const KEYS = new Set();   // textos já no dicionário contam sempre como texto
 function loadCorpus() {
   for (const l of ['en', 'de', 'fr']) {
     const f = path.join(__dirname, `${l}.json`); if (!fs.existsSync(f)) continue;
     const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+    for (const k of Object.keys(d)) KEYS.add(k);
     for (const [k, v] of Object.entries(d)) if (v !== k) for (const w of k.replace(/<[^>]*>/g, ' ').toLowerCase().match(/[a-zà-ÿ]{3,}/g) || []) CORPUS.add(w);
   }
 }
 function prose(text) {
+  if (KEYS.has(String(text))) return true;
   const t = String(text).replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\{\d+!?\}/g, ' ').replace(/\s+/g, ' ').trim();
   if (!/[A-Za-zÀ-ÿ]{2}/.test(t)) return false;
   if (/^(https?:|\/|\.\/|data:|#[\w-]|tel:|mailto:)\S*$/.test(String(text).trim().replace(/\{\d+!?\}/g, 'X'))) return false;            // endereços
@@ -167,7 +170,7 @@ function htmlTranslate(html, dict, seen, where) {
   const flush = () => {
     if (!run.length) return;
     const txtIdx = run.map((t, i) => (t[0] !== '<' && t.trim()) ? i : -1).filter(i => i >= 0);
-    if (!txtIdx.length) { out.push(...run); run = []; return; }
+    if (!txtIdx.length) { out.push(...run.map(t => t[0] === '<' ? attrTranslate(t, dict, seen) : t)); run = []; return; }
     let a = txtIdx[0], b = txtIdx[txtIdx.length - 1];
     while (a > 0 && (isInline(run[a - 1]) && !run[a - 1].startsWith('</') || (run[a - 1][0] !== '<' && !run[a - 1].trim() && a - 1 > 0 && isInline(run[a - 2]) && !run[a - 2].startsWith('</')))) a--;
     while (b < run.length - 1 && isInline(run[b + 1]) && run[b + 1].startsWith('</')) b++;
@@ -281,6 +284,8 @@ function main() {
       .replace(/href=(\\?["'])ar\1/g, `href=$1ar-${lang}$1`)
       .replace(/href=(\\?["'])\.\/\1/g, `href=$1/${lang}$1`)
       .replace(/https:\/\/www\.ipma\.pt\/pt\//g, 'https://www.ipma.pt/en/')
+      // seletores que usam o texto de um aria-label: acompanham a tradução
+      .replace(/\[aria-label=(\\?")([^"\\]+)\1\]/g, (m, q, t) => typeof dict[t] === 'string' ? `[aria-label=${q}${dict[t]}${q}]` : m)
       .split('["N","NE","E","SE","S","SO","O","NO"]').join(JSON.stringify(RUMOS[lang]))
       // dias da semana abreviados usados como chave (w:"Ter", {Dom:..}): troca-se em todo o lado de uma vez
       .replace(/\bw:"(Dom|Seg|Ter|Qua|Qui|Sex|Sáb)"/g, (m, a) => `w:${JSON.stringify(DIAS[lang][a])}`)

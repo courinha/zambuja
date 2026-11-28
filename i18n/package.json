@@ -1,0 +1,7 @@
+{
+  "name": "zambuja-i18n",
+  "private": true,
+  "description": "Gera as versões en/de/fr do site a partir dos ficheiros em português.",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "acorn": "^8.14.0", "acorn-walk": "^8.3.4" }
+}

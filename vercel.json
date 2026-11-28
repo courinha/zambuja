@@ -87,6 +87,11 @@
       ],
       "destination": "https://zambujeira.pt/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:lang(en|de|fr)/",
+      "destination": "/:lang",
+      "permanent": true
     }
   ],
   "functions": {

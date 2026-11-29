@@ -2363,5 +2363,273 @@
  "img/zambujeira-relevo.571331df.webp": "img/zambujeira-relevo.571331df.webp",
  "img/zambujeira-chao-a.61a80ae8.webp": "img/zambujeira-chao-a.61a80ae8.webp",
  "img/zambujeira-chao-b.9645b8c8.webp": "img/zambujeira-chao-b.9645b8c8.webp",
- "img/zambujeira-chao-c.7505294b.webp": "img/zambujeira-chao-c.7505294b.webp"
+ "img/zambujeira-chao-c.7505294b.webp": "img/zambujeira-chao-c.7505294b.webp",
+ "<div class=\"sky-shots\" role=\"group\" aria-label=\"Vista\"><button type=\"button\" data-shot=\"praia\" aria-pressed=\"true\">Praia e vila</button><button type=\"button\" data-shot=\"ceu\" aria-pressed=\"false\">Céu</button><button type=\"button\" data-shot=\"campismo\" aria-pressed=\"false\"><span class=\"lg\">Parque de campismo</span><span class=\"sm\">Campismo</span></button><button type=\"button\" data-shot=\"amalia\" aria-pressed=\"false\"><span class=\"lg\">Praia da Amália</span><span class=\"sm\">Amália</span></button><button type=\"button\" data-shot=\"azenha\" aria-pressed=\"false\"><span class=\"lg\">Azenha do Mar</span><span class=\"sm\">Azenha</span></button><span class=\"sky-zoom\"><button type=\"button\" data-z=\"in\" aria-label=\"Aproximar\">+</button><button type=\"button\" data-z=\"out\" aria-label=\"Afastar\">−</button></span></div><div class=\"sky-poster\" aria-hidden=\"true\"></div><div class=\"sky-scene\" role=\"img\" aria-label=\"A Zambujeira do Mar em 3D, com o sol, a lua e a maré do momento escolhido\"></div><div class=\"sky-tags\" aria-hidden=\"true\"></div>\n    <div class=\"sky-ui\" role=\"group\" aria-label=\"O céu da Zambujeira ao longo do dia\">\n      <div class=\"sky-row\">\n        <p class=\"sky-now\" aria-live=\"polite\"><b id=\"skyHM\">--:--</b><span id=\"skyLbl\">agora</span></p>\n        <div class=\"sky-acts\">\n          <button type=\"button\" class=\"sky-btn\" id=\"skyView\" hidden>Repor vista</button>\n          <button type=\"button\" class=\"sky-btn sky-back\" id=\"skyBack\" hidden>Agora</button>\n          <button type=\"button\" class=\"sky-btn sky-icon sky-exp\" id=\"skyExp\" aria-label=\"Explorar o mapa 3D em ecrã inteiro\" title=\"Explorar o mapa em ecrã inteiro\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3H4v5M15 3h5v5M9 21H4v-5M15 21h5v-5\"/><path d=\"M4 3l6 6M20 3l-6 6M4 21l6-6M20 21l-6-6\"/></svg></button><a class=\"sky-btn sky-icon sky-ar\" id=\"skyAR\" href=\"ar\" aria-label=\"Ver o céu em realidade aumentada, no telemóvel\" title=\"Céu em realidade aumentada\" aria-haspopup=\"dialog\" aria-expanded=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\"/><path d=\"M12 5.5v1.3M12 17.2v1.3M5.5 12h1.3M17.2 12h1.3\"/></svg></a>\n          <div class=\"sky-qr\" id=\"skyQR\" role=\"dialog\" aria-label=\"Abrir o céu em realidade aumentada no telemóvel\" hidden><div class=\"qr\"><svg viewBox=\"0 0 25 25\" shape-rendering=\"crispEdges\" aria-label=\"Código QR de zambujeira.pt/ar\" role=\"img\"><path class=\"qrline\" stroke=\"#0b1a33\" d=\"M0 0.5h7m1 0h1m1 0h5m3 0h7m-25 1h1m5 0h1m5 0h1m5 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h2m3 0h1m3 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m1 0h1m4 0h2m1 0h1m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-16 1h4m-13 1h1m1 0h1m3 0h2m1 0h2m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1m-25 1h1m1 0h1m2 0h1m1 0h1m2 0h1m3 0h3m1 0h2m1 0h1m1 0h2m-25 1h1m1 0h1m1 0h3m6 0h3m1 0h3m1 0h2m1 0h1m-23 1h1m7 0h1m5 0h2m2 0h2m-21 1h3m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m5 0h1m-20 1h1m1 0h2m1 0h1m1 0h1m1 0h3m1 0h2m3 0h2m-25 1h2m1 0h1m1 0h2m5 0h2m1 0h2m4 0h2m1 0h1m-23 1h2m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m1 0h3m-22 1h4m1 0h2m2 0h2m1 0h1m1 0h1m1 0h5m2 0h1m-16 1h1m1 0h1m2 0h1m2 0h1m3 0h1m3 0h1m-25 1h7m1 0h1m1 0h3m3 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m5 0h1m3 0h1m3 0h3m3 0h1m-21 1h1m1 0h3m1 0h1m4 0h2m2 0h6m2 0h1m-24 1h1m1 0h3m1 0h1m3 0h1m4 0h1m1 0h1m2 0h1m1 0h2m-24 1h1m1 0h3m1 0h1m1 0h1m2 0h4m1 0h2m1 0h3m1 0h2m-25 1h1m5 0h1m4 0h1m2 0h3m2 0h2m-21 1h7m1 0h1m1 0h2m4 0h2m3 0h1m2 0h1\"/></svg></div><div class=\"qr-t\"><b>Céu AR, no telemóvel</b><span>Aponta a câmara do telemóvel ao código, ou abre <em>zambujeira.pt/ar</em>. Na Zambujeira vês o céu por cima da câmara; longe dela, a praia em 3D com o céu e a maré de agora.</span></div></div>\n          <button type=\"button\" class=\"sky-btn sky-icon\" id=\"skyPlay\" aria-label=\"Ver o dia a passar\">{0}</button>\n        </div>\n      </div>\n      <button type=\"button\" class=\"sky-tide\" id=\"skyTide\" hidden title=\"Ver a maré a passar\"><i></i><span></span><svg class=\"tide-spark\" viewBox=\"0 0 96 24\" aria-hidden=\"true\"><path class=\"ts-a\"/><path class=\"ts-l\"/><circle class=\"ts-d\" r=\"3\"/></svg><b class=\"ts-play\"><span class=\"tp-ic\" aria-hidden=\"true\">▶</span><span class=\"tp-tx\">Ver as marés de hoje</span></b></button>\n      <div class=\"sky-chips\">\n        <button type=\"button\" class=\"sky-chip\" data-k=\"rise\"><i>{1}</i><span></span></button>\n        <button type=\"button\" class=\"sky-chip\" data-k=\"set\"><i>{2}</i><span></span></button>\n        <button type=\"button\" class=\"sky-chip\" data-k=\"moon\"><i></i><span></span></button>\n      </div>\n      <div class=\"sky-wxs\" id=\"skyWxs\" aria-label=\"Previsão do tempo para o dia\"></div>\n      <div class=\"sky-track\"><div class=\"sky-band\" id=\"skyBand\"></div><div class=\"sky-marks\" id=\"skyMarks\"></div>\n        <input type=\"range\" id=\"skyRange\" min=\"0\" max=\"1439\" step=\"1\" aria-label=\"Hora do dia na Zambujeira\"></div>\n      <div class=\"sky-hours\" aria-hidden=\"true\"><span>0h</span><span>6h</span><span>12h</span><span>18h</span><span>24h</span></div>\n      <div class=\"sky-foot\"><span class=\"sky-drag\" id=\"skyDrag\"><span class=\"dk\">Arrasta para mover · botão direito ou shift para rodar · scroll para aproximar</span><span class=\"tc\">Arrasta para mover · dois dedos para aproximar e rodar</span></span><button type=\"button\" class=\"sky-cachehint\" id=\"zcHint\">Há uma cache <span class=\"lg\">escondida </span>no mapa</button><a class=\"sky-credit\" id=\"skyCredit\" href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">Mapa © OpenStreetMap · Relevo © DGT</a></div>\n    </div>": {
+  "r": [
+   [
+    "aria-label=\"Vista\"",
+    "aria-label=\"Vue\""
+   ],
+   [
+    ">Praia e vila<",
+    ">Plage et village<"
+   ],
+   [
+    ">Céu<",
+    ">Ciel<"
+   ],
+   [
+    ">Parque de campismo<",
+    ">Camping<"
+   ],
+   [
+    ">Campismo<",
+    ">Camping<"
+   ],
+   [
+    "aria-label=\"Aproximar\"",
+    "aria-label=\"Zoomer\""
+   ],
+   [
+    "aria-label=\"Afastar\"",
+    "aria-label=\"Dézoomer\""
+   ],
+   [
+    "A Zambujeira do Mar em 3D, com o sol, a lua e a maré do momento escolhido",
+    "Zambujeira do Mar en 3D, avec le soleil, la lune et la marée du moment choisi"
+   ],
+   [
+    "O céu da Zambujeira ao longo do dia",
+    "Le ciel de Zambujeira au fil de la journée"
+   ],
+   [
+    ">agora<",
+    ">maintenant<"
+   ],
+   [
+    "Repor vista",
+    "Réinitialiser la vue"
+   ],
+   [
+    ">Agora<",
+    ">Maintenant<"
+   ],
+   [
+    "Explorar o mapa 3D em ecrã inteiro",
+    "Explorer la carte 3D en plein écran"
+   ],
+   [
+    "Explorar o mapa em ecrã inteiro",
+    "Explorer la carte en plein écran"
+   ],
+   [
+    "Ver o céu em realidade aumentada, no telemóvel",
+    "Voir le ciel en réalité augmentée sur le téléphone"
+   ],
+   [
+    "Abrir o céu em realidade aumentada no telemóvel",
+    "Ouvrir le ciel en réalité augmentée sur le téléphone"
+   ],
+   [
+    "\"Céu em realidade aumentada\"",
+    "\"Ciel en réalité augmentée\""
+   ],
+   [
+    "Código QR de zambujeira.pt/ar",
+    "Code QR de zambujeira.pt/ar"
+   ],
+   [
+    "Céu AR, no telemóvel",
+    "Ciel AR, sur le téléphone"
+   ],
+   [
+    "Aponta a câmara do telemóvel ao código, ou abre ",
+    "Pointez l'appareil photo du téléphone vers le code, ou ouvrez "
+   ],
+   [
+    ". Na Zambujeira vês o céu por cima da câmara; longe dela, a praia em 3D com o céu e a maré de agora.",
+    ". À Zambujeira, vous voyez le ciel sur l'image de la caméra ; ailleurs, la plage en 3D avec le ciel et la marée du moment."
+   ],
+   [
+    "Ver o dia a passar",
+    "Voir la journée défiler"
+   ],
+   [
+    "Ver a maré a passar",
+    "Voir la marée défiler"
+   ],
+   [
+    "Ver as marés de hoje",
+    "Voir les marées du jour"
+   ],
+   [
+    "Previsão do tempo para o dia",
+    "Prévision météo du jour"
+   ],
+   [
+    "Hora do dia na Zambujeira",
+    "Heure de la journée à Zambujeira"
+   ],
+   [
+    "Arrasta para mover · botão direito ou shift para rodar · scroll para aproximar",
+    "Faites glisser pour déplacer · clic droit ou Maj pour pivoter · molette pour zoomer"
+   ],
+   [
+    "Arrasta para mover · dois dedos para aproximar e rodar",
+    "Faites glisser pour déplacer · deux doigts pour zoomer et pivoter"
+   ],
+   [
+    "Há uma cache ",
+    "Il y a une cache "
+   ],
+   [
+    "escondida ",
+    "cachée "
+   ],
+   [
+    "no mapa",
+    "sur la carte"
+   ],
+   [
+    "Mapa © OpenStreetMap · Relevo © DGT",
+    "Carte © OpenStreetMap · Relief © DGT"
+   ]
+  ]
+ },
+ "<div class=\"sky-shots\" role=\"group\" aria-label=\"Vista\"><button type=\"button\" data-shot=\"praia\" aria-pressed=\"true\">Praia e vila</button><button type=\"button\" data-shot=\"ceu\" aria-pressed=\"false\">Céu</button><button type=\"button\" data-shot=\"campismo\" aria-pressed=\"false\"><span class=\"lg\">Parque de campismo</span><span class=\"sm\">Campismo</span></button><span class=\"sky-more\"><button type=\"button\" class=\"sky-more-t\" aria-haspopup=\"true\" aria-expanded=\"false\"><span class=\"smt\">Arredores</span><svg viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M3 4.5l3 3 3-3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><span class=\"sky-more-m\" hidden><button type=\"button\" data-shot=\"amalia\" aria-pressed=\"false\">Praia da Amália</button><button type=\"button\" data-shot=\"azenha\" aria-pressed=\"false\">Azenha do Mar</button></span></span><span class=\"sky-zoom\"><button type=\"button\" data-z=\"in\" aria-label=\"Aproximar\">+</button><button type=\"button\" data-z=\"out\" aria-label=\"Afastar\">−</button></span></div><div class=\"sky-poster\" aria-hidden=\"true\"></div><div class=\"sky-scene\" role=\"img\" aria-label=\"A Zambujeira do Mar em 3D, com o sol, a lua e a maré do momento escolhido\"></div><div class=\"sky-tags\" aria-hidden=\"true\"></div>\n    <div class=\"sky-ui\" role=\"group\" aria-label=\"O céu da Zambujeira ao longo do dia\">\n      <div class=\"sky-row\">\n        <p class=\"sky-now\" aria-live=\"polite\"><b id=\"skyHM\">--:--</b><span id=\"skyLbl\">agora</span></p>\n        <div class=\"sky-acts\">\n          <button type=\"button\" class=\"sky-btn\" id=\"skyView\" hidden>Repor vista</button>\n          <button type=\"button\" class=\"sky-btn sky-back\" id=\"skyBack\" hidden>Agora</button>\n          <button type=\"button\" class=\"sky-btn sky-icon sky-exp\" id=\"skyExp\" aria-label=\"Explorar o mapa 3D em ecrã inteiro\" title=\"Explorar o mapa em ecrã inteiro\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3H4v5M15 3h5v5M9 21H4v-5M15 21h5v-5\"/><path d=\"M4 3l6 6M20 3l-6 6M4 21l6-6M20 21l-6-6\"/></svg></button><a class=\"sky-btn sky-icon sky-ar\" id=\"skyAR\" href=\"ar\" aria-label=\"Ver o céu em realidade aumentada, no telemóvel\" title=\"Céu em realidade aumentada\" aria-haspopup=\"dialog\" aria-expanded=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2\"/><circle cx=\"12\" cy=\"12\" r=\"3.2\"/><path d=\"M12 5.5v1.3M12 17.2v1.3M5.5 12h1.3M17.2 12h1.3\"/></svg></a>\n          <div class=\"sky-qr\" id=\"skyQR\" role=\"dialog\" aria-label=\"Abrir o céu em realidade aumentada no telemóvel\" hidden><div class=\"qr\"><svg viewBox=\"0 0 25 25\" shape-rendering=\"crispEdges\" aria-label=\"Código QR de zambujeira.pt/ar\" role=\"img\"><path class=\"qrline\" stroke=\"#0b1a33\" d=\"M0 0.5h7m1 0h1m1 0h5m3 0h7m-25 1h1m5 0h1m5 0h1m5 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m2 0h2m3 0h1m3 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m1 0h1m4 0h2m1 0h1m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-16 1h4m-13 1h1m1 0h1m3 0h2m1 0h2m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1m-25 1h1m1 0h1m2 0h1m1 0h1m2 0h1m3 0h3m1 0h2m1 0h1m1 0h2m-25 1h1m1 0h1m1 0h3m6 0h3m1 0h3m1 0h2m1 0h1m-23 1h1m7 0h1m5 0h2m2 0h2m-21 1h3m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m5 0h1m-20 1h1m1 0h2m1 0h1m1 0h1m1 0h3m1 0h2m3 0h2m-25 1h2m1 0h1m1 0h2m5 0h2m1 0h2m4 0h2m1 0h1m-23 1h2m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m1 0h3m-22 1h4m1 0h2m2 0h2m1 0h1m1 0h1m1 0h5m2 0h1m-16 1h1m1 0h1m2 0h1m2 0h1m3 0h1m3 0h1m-25 1h7m1 0h1m1 0h3m3 0h1m1 0h1m1 0h1m3 0h1m-25 1h1m5 0h1m3 0h1m3 0h3m3 0h1m-21 1h1m1 0h3m1 0h1m4 0h2m2 0h6m2 0h1m-24 1h1m1 0h3m1 0h1m3 0h1m4 0h1m1 0h1m2 0h1m1 0h2m-24 1h1m1 0h3m1 0h1m1 0h1m2 0h4m1 0h2m1 0h3m1 0h2m-25 1h1m5 0h1m4 0h1m2 0h3m2 0h2m-21 1h7m1 0h1m1 0h2m4 0h2m3 0h1m2 0h1\"/></svg></div><div class=\"qr-t\"><b>Céu AR, no telemóvel</b><span>Aponta a câmara do telemóvel ao código, ou abre <em>zambujeira.pt/ar</em>. Na Zambujeira vês o céu por cima da câmara; longe dela, a praia em 3D com o céu e a maré de agora.</span></div></div>\n          <button type=\"button\" class=\"sky-btn sky-icon\" id=\"skyPlay\" aria-label=\"Ver o dia a passar\">{0}</button>\n        </div>\n      </div>\n      <button type=\"button\" class=\"sky-tide\" id=\"skyTide\" hidden title=\"Ver a maré a passar\"><i></i><span></span><svg class=\"tide-spark\" viewBox=\"0 0 96 24\" aria-hidden=\"true\"><path class=\"ts-a\"/><path class=\"ts-l\"/><circle class=\"ts-d\" r=\"3\"/></svg><b class=\"ts-play\"><span class=\"tp-ic\" aria-hidden=\"true\">▶</span><span class=\"tp-tx\">Ver as marés de hoje</span></b></button>\n      <div class=\"sky-chips\">\n        <button type=\"button\" class=\"sky-chip\" data-k=\"rise\"><i>{1}</i><span></span></button>\n        <button type=\"button\" class=\"sky-chip\" data-k=\"set\"><i>{2}</i><span></span></button>\n        <button type=\"button\" class=\"sky-chip\" data-k=\"moon\"><i></i><span></span></button>\n      </div>\n      <div class=\"sky-wxs\" id=\"skyWxs\" aria-label=\"Previsão do tempo para o dia\"></div>\n      <div class=\"sky-track\"><div class=\"sky-band\" id=\"skyBand\"></div><div class=\"sky-marks\" id=\"skyMarks\"></div>\n        <input type=\"range\" id=\"skyRange\" min=\"0\" max=\"1439\" step=\"1\" aria-label=\"Hora do dia na Zambujeira\"></div>\n      <div class=\"sky-hours\" aria-hidden=\"true\"><span>0h</span><span>6h</span><span>12h</span><span>18h</span><span>24h</span></div>\n      <div class=\"sky-foot\"><span class=\"sky-drag\" id=\"skyDrag\"><span class=\"dk\">Arrasta para mover · botão direito ou shift para rodar · scroll para aproximar</span><span class=\"tc\">Arrasta para mover · dois dedos para aproximar e rodar</span></span><button type=\"button\" class=\"sky-cachehint\" id=\"zcHint\">Há uma cache <span class=\"lg\">escondida </span>no mapa</button><a class=\"sky-credit\" id=\"skyCredit\" href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">Mapa © OpenStreetMap · Relevo © DGT</a></div>\n    </div>": {
+  "r": [
+   [
+    "aria-label=\"Vista\"",
+    "aria-label=\"Vue\""
+   ],
+   [
+    ">Praia e vila<",
+    ">Plage et village<"
+   ],
+   [
+    ">Céu<",
+    ">Ciel<"
+   ],
+   [
+    ">Parque de campismo<",
+    ">Camping<"
+   ],
+   [
+    ">Campismo<",
+    ">Camping<"
+   ],
+   [
+    "aria-label=\"Aproximar\"",
+    "aria-label=\"Zoomer\""
+   ],
+   [
+    "aria-label=\"Afastar\"",
+    "aria-label=\"Dézoomer\""
+   ],
+   [
+    "A Zambujeira do Mar em 3D, com o sol, a lua e a maré do momento escolhido",
+    "Zambujeira do Mar en 3D, avec le soleil, la lune et la marée du moment choisi"
+   ],
+   [
+    "O céu da Zambujeira ao longo do dia",
+    "Le ciel de Zambujeira au fil de la journée"
+   ],
+   [
+    ">agora<",
+    ">maintenant<"
+   ],
+   [
+    "Repor vista",
+    "Réinitialiser la vue"
+   ],
+   [
+    ">Agora<",
+    ">Maintenant<"
+   ],
+   [
+    "Explorar o mapa 3D em ecrã inteiro",
+    "Explorer la carte 3D en plein écran"
+   ],
+   [
+    "Explorar o mapa em ecrã inteiro",
+    "Explorer la carte en plein écran"
+   ],
+   [
+    "Ver o céu em realidade aumentada, no telemóvel",
+    "Voir le ciel en réalité augmentée sur le téléphone"
+   ],
+   [
+    "Abrir o céu em realidade aumentada no telemóvel",
+    "Ouvrir le ciel en réalité augmentée sur le téléphone"
+   ],
+   [
+    "\"Céu em realidade aumentada\"",
+    "\"Ciel en réalité augmentée\""
+   ],
+   [
+    "Código QR de zambujeira.pt/ar",
+    "Code QR de zambujeira.pt/ar"
+   ],
+   [
+    "Céu AR, no telemóvel",
+    "Ciel AR, sur le téléphone"
+   ],
+   [
+    "Aponta a câmara do telemóvel ao código, ou abre ",
+    "Pointez l'appareil photo du téléphone vers le code, ou ouvrez "
+   ],
+   [
+    ". Na Zambujeira vês o céu por cima da câmara; longe dela, a praia em 3D com o céu e a maré de agora.",
+    ". À Zambujeira, vous voyez le ciel sur l'image de la caméra ; ailleurs, la plage en 3D avec le ciel et la marée du moment."
+   ],
+   [
+    "Ver o dia a passar",
+    "Voir la journée défiler"
+   ],
+   [
+    "Ver a maré a passar",
+    "Voir la marée défiler"
+   ],
+   [
+    "Ver as marés de hoje",
+    "Voir les marées du jour"
+   ],
+   [
+    "Previsão do tempo para o dia",
+    "Prévision météo du jour"
+   ],
+   [
+    "Hora do dia na Zambujeira",
+    "Heure de la journée à Zambujeira"
+   ],
+   [
+    "Arrasta para mover · botão direito ou shift para rodar · scroll para aproximar",
+    "Faites glisser pour déplacer · clic droit ou Maj pour pivoter · molette pour zoomer"
+   ],
+   [
+    "Arrasta para mover · dois dedos para aproximar e rodar",
+    "Faites glisser pour déplacer · deux doigts pour zoomer et pivoter"
+   ],
+   [
+    "Há uma cache ",
+    "Il y a une cache "
+   ],
+   [
+    "escondida ",
+    "cachée "
+   ],
+   [
+    "no mapa",
+    "sur la carte"
+   ],
+   [
+    "Mapa © OpenStreetMap · Relevo © DGT",
+    "Carte © OpenStreetMap · Relief © DGT"
+   ],
+   [
+    ">Arredores<",
+    ">Alentours<"
+   ]
+  ]
+ }
 }

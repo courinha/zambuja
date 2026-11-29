@@ -2345,5 +2345,16 @@
     "coefficient <b>{5}</b> <span class=\"u\">(20 to 120)</span>"
    ]
   ]
- }
+ },
+ "Cabeçalho 3D: relevo do Modelo Digital do Terreno LiDAR 2024 (<a href=\"https://www.dgterritorio.gov.pt/\">DGT</a>, 50 cm e 2 m); posição das rochas e do mato acertada pelos Ortofotomapas 2018 (DGT, 25 cm); parque de campismo redesenhado com os Ortofotomapas 2025 (DGT, 25 cm) e o Modelo Digital de Superfície LiDAR 2024 (DGT, 50 cm); casas, ruas e caminhos © contribuidores do <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a>": "3D header: terrain from the 2024 LiDAR Digital Terrain Model (<a href=\"https://www.dgterritorio.gov.pt/\">DGT</a>, 50 cm and 2 m); rock and scrub positions matched to the 2018 orthophotos (DGT, 25 cm); camp redrawn from the 2025 orthophotos (DGT, 25 cm) and the 2024 LiDAR Digital Surface Model (DGT, 50 cm); houses, streets and paths © <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
+ "Encontraste um erro ou falta alguma coisa? <a href=\"#contacto\" class=\"js-mail\">Envia-nos uma mensagem</a>": "Found a mistake or something missing? <a href=\"#contacto\" class=\"js-mail\">Send us a message</a>",
+ ".com?subject=": ".com?subject=",
+ "Zambujeira.pt · erro ou atualização": "Zambujeira.pt · mistake or update",
+ "Novidades · versão 3.1": "What's new · version 3.1",
+ "Versão 3.1<span>29 de novembro de 2026</span>": "Version 3.1<span>29 November 2026</span>",
+ "⛺ Parque de campismo redesenhado de raiz com a fotografia aérea de 2025 e o LiDAR da DGT: contorno, ruas e piscinas no traçado real": "⛺ Campsite rebuilt from scratch with the 2025 aerial photos and DGT LiDAR: boundary, roads and pools on their real layout",
+ "🏕️ Cinquenta casas móveis e bungalows no sítio e com o tamanho que têm no terreno, à sombra dos pinheiros, agora medidos um a um": "🏕️ Fifty mobile homes and bungalows where they actually stand and at their real size, in the shade of pines now measured one by one",
+ "🅿️ O estacionamento comprido junto à estrada, à entrada do parque, passa a aparecer no mapa": "🅿️ The long car park by the road, at the campsite entrance, now appears on the map",
+ "✉️ Rodapé reorganizado no telemóvel, no tablet e no computador, com um atalho para avisar de um erro ou pedir uma atualização": "✉️ Footer reorganised for phone, tablet and desktop, with a shortcut to report a mistake or ask for an update",
+ "⛺ Tendas, caravanas e autocaravanas nos lotes, e fios de lâmpadas em algumas tendas que acendem ao anoitecer": "⛺ Tents, caravans and motorhomes on the pitches, with strings of bulbs at some tents that light up at dusk"
 }

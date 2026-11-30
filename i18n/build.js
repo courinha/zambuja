@@ -245,6 +245,9 @@ function jsonldTranslate(body, dict, seen) {
 /* ---------- ficheiros ---------- */
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const write = (f, s) => fs.writeFileSync(path.join(ROOT, f), s);
+/* data de hoje (Lisboa) no sitemap e no dateModified da página portuguesa */
+const HOJE = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Lisbon' });
+{ const ix = read('index.html'), nx = ix.replace(/"dateModified": "[0-9-]+"/, `"dateModified": "${HOJE}"`); if (nx !== ix) write('index.html', nx); }
 const hash8 = s => crypto.createHash('sha256').update(s).digest('hex').slice(0, 8);
 const JSNAME = /\b([A-Za-z0-9_-]+(?:\.min)?)\.([0-9a-f]{8})\.js\b/g;
 
@@ -324,7 +327,7 @@ function main() {
   // sitemap com as línguas
   const alt = loc => ['pt-PT:/', ...Object.keys(LANGS).map(l => `${l}:/${l}`), 'x-default:/'].map(x => { const [hl, u] = x.split(':'); return `<xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${u}"/>`; }).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">` +
-    ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><changefreq>daily</changefreq>${alt()}</url>`).join('') + '</urlset>\n');
+    ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${HOJE}</lastmod><changefreq>daily</changefreq>${alt()}</url>`).join('') + '</urlset>\n');
 
   // service worker: versão nova sempre que algo muda; as páginas das outras línguas guardam-se quando são visitadas
   const sw = read('sw.js');

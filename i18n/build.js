@@ -324,7 +324,7 @@ function main() {
   // sitemap com as línguas
   const alt = loc => ['pt-PT:/', ...Object.keys(LANGS).map(l => `${l}:/${l}`), 'x-default:/'].map(x => { const [hl, u] = x.split(':'); return `<xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${u}"/>`; }).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">` +
-    ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><changefreq>daily</changefreq>${alt()}</url>`).join('') + '</urlset>\n');
+    ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>daily</changefreq>${alt()}</url>`).join('') + '</urlset>\n');
 
   // service worker: versão nova sempre que algo muda; as páginas das outras línguas guardam-se quando são visitadas
   const sw = read('sw.js');

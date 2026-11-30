@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /ar
 Sitemap: https://zambujeira.pt/sitemap.xml

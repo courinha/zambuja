@@ -315,6 +315,7 @@ function main() {
         .replace(/"inLanguage":\s*"pt-PT"/, `"inLanguage": "${L.loc}"`)
         .replace(/(<link rel="canonical" href=")[^"]*"/, `$1${SITE}${p.url(lang)}"`)
         .replace(/(<meta property="og:url" content=")[^"]*"/, `$1${SITE}${p.url(lang)}"`)
+        .replace(/partilha\.jpg\?/g, `partilha-${lang}.jpg?`)
         .replace(/"url":\s*"https:\/\/zambujeira\.pt\/"/, `"url": "${SITE}${p.url(lang)}"`)
         .replace(/href="\/"(\s+id="arBack"|\s+class="back")/g, `href="/${lang}"$1`);
       write(p.out(lang), h);

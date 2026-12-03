@@ -2812,5 +2812,15 @@
  "Zambujeira · Tide & Moon": "Zambujeira · Tide & Moon",
  "Parque Natural do Sudoeste Alentejano e Costa Vicentina": "Southwest Alentejo and Vicentine Coast Natural Park",
  "tab_open": "tab_open",
- "ar_open": "ar_open"
+ "ar_open": "ar_open",
+ "3 de dezembro de 2026": "3 December 2026",
+ "3 de dezembro": "3 December",
+ "3 de dezembro de 2026, 01h10": "3 December 2026, 01:10",
+ "Maré média, com a maré alta de dia cedo, às 08:22.": "Medium tide, with high tide early in the day, at 08:22.",
+ "Maré média, com a maré alta de dia cedo, às 09:25.": "Medium tide, with high tide early in the day, at 09:25.",
+ "Maré média, com a maré alta de dia cedo, às 10:38.": "Medium tide, with high tide early in the day, at 10:38.",
+ "Maré média, com a subida toda de manhã e a maré alta às 11:46.": "Medium tide, rising all morning, high tide at 11:46.",
+ "<span class=\"ut\"><span class=\"ex\">Marés, sol, lua e tempo da Zambujeira · atualizado</span><span class=\"ex2\">Atualizado</span> a <b data-m=\"atualizadoCurto\">3 de dezembro</b></span>": "<span class=\"ut\"><span class=\"ex\">Zambujeira tides, sun, moon and weather · updated</span><span class=\"ex2\">Updated</span> <b data-m=\"atualizadoCurto\">3 December</b></span>",
+ "<strong>Este guia é de <span data-m=\"nome\">dezembro</span> de 2026.</strong> <span id=\"staleTxt\">As marés e os dias que vês abaixo estão atualizados a <span data-m=\"atualizado\">3 de dezembro de 2026</span>.</span>": "<strong>This guide is for <span data-m=\"nome\">December</span> 2026.</strong> <span id=\"staleTxt\">The tides and days you see below are up to date as of <span data-m=\"atualizado\">3 December 2026</span>.</span>",
+ "Marés, coeficientes, fases da lua e horas de sol e lua para Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, conferidos de novo a 3 de dezembro com as marés de Sines. O mês inteiro e os primeiros dias de janeiro já vêm do Wisuki": "Tides, coefficients, moon phases and sun and moon times for Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, checked again on 3 December against the Sines tides. The whole month and the first days of January now come from Wisuki"
 }

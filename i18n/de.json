@@ -2812,5 +2812,15 @@
  "Zambujeira · Tide & Moon": "Zambujeira · Tide & Moon",
  "Parque Natural do Sudoeste Alentejano e Costa Vicentina": "Naturpark Südwestalentejo und Costa Vicentina",
  "tab_open": "tab_open",
- "ar_open": "ar_open"
+ "ar_open": "ar_open",
+ "3 de dezembro de 2026": "3. Dezember 2026",
+ "3 de dezembro": "3. Dezember",
+ "3 de dezembro de 2026, 01h10": "3. Dezember 2026, 01:10",
+ "Maré média, com a maré alta de dia cedo, às 08:22.": "Mittlere Tide, Hochwasser früh am Tag, um 08:22.",
+ "Maré média, com a maré alta de dia cedo, às 09:25.": "Mittlere Tide, Hochwasser früh am Tag, um 09:25.",
+ "Maré média, com a maré alta de dia cedo, às 10:38.": "Mittlere Tide, Hochwasser früh am Tag, um 10:38.",
+ "Maré média, com a subida toda de manhã e a maré alta às 11:46.": "Mittlere Tide, steigt den ganzen Vormittag, Hochwasser um 11:46.",
+ "<span class=\"ut\"><span class=\"ex\">Marés, sol, lua e tempo da Zambujeira · atualizado</span><span class=\"ex2\">Atualizado</span> a <b data-m=\"atualizadoCurto\">3 de dezembro</b></span>": "<span class=\"ut\"><span class=\"ex\">Gezeiten, Sonne, Mond und Wetter in Zambujeira · aktualisiert</span><span class=\"ex2\">Aktualisiert</span> am <b data-m=\"atualizadoCurto\">3. Dezember</b></span>",
+ "<strong>Este guia é de <span data-m=\"nome\">dezembro</span> de 2026.</strong> <span id=\"staleTxt\">As marés e os dias que vês abaixo estão atualizados a <span data-m=\"atualizado\">3 de dezembro de 2026</span>.</span>": "<strong>Dieser Führer gilt für <span data-m=\"nome\">Dezember</span> 2026.</strong> <span id=\"staleTxt\">Die Gezeiten und Tage unten sind auf dem Stand vom <span data-m=\"atualizado\">3. Dezember 2026</span>.</span>",
+ "Marés, coeficientes, fases da lua e horas de sol e lua para Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, conferidos de novo a 3 de dezembro com as marés de Sines. O mês inteiro e os primeiros dias de janeiro já vêm do Wisuki": "Gezeiten, Koeffizienten, Mondphasen sowie Sonnen- und Mondzeiten für Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, am 3. Dezember erneut mit den Gezeiten von Sines abgeglichen. Der ganze Monat und die ersten Januartage kommen jetzt von Wisuki"
 }

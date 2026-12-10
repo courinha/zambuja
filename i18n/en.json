@@ -2839,7 +2839,7 @@
  },
  "Marés da Zambujeira do Mar hoje · Tempo, lua e pesca | Tide &amp; Moon": "Zambujeira do Mar tide times today · Weather, moon &amp; fishing | Tide &amp; Moon",
  "Marés da Zambujeira do Mar hoje · Tempo, lua e pesca | Tide & Moon": "Zambujeira do Mar tide times today · Weather, moon & fishing | Tide & Moon",
- "Tábua de marés da Zambujeira do Mar para hoje e dezembro de 2026: horas da maré alta e baixa, coeficientes, tempo, lua e pesca à rocha.": "Zambujeira do Mar tide table for today and December 2026: high and low tide times, coefficients, weather, moon and rock fishing.",
+ "Tábua de marés da Zambujeira do Mar para hoje e dezembro de 2026: maré alta e baixa, coeficientes, previsão do tempo e avisos do IPMA, lua e pesca à rocha.": "Zambujeira do Mar tide table for today and December 2026: high and low tide times, coefficients, weather forecast and IPMA warnings, moon and rock fishing.",
  "<span class=\"sr\">Marés, tempo e lua na Zambujeira do Mar. </span>O tempo muda.<br> O mar também.": "<span class=\"sr\">Tides, weather and moon in Zambujeira do Mar. </span>The weather changes.<br> So does the sea.",
  "Tábua de marés, dia a dia": "Tide table, day by day",
  "A tábua de marés da Zambujeira do Mar para o mês inteiro, com as horas da maré alta e da maré baixa. O número em cada dia é o <b>coeficiente</b>, a força da maré numa escala de 20 a 120: quanto mais alto, mais a água sobe e desce. A cor diz o mesmo de relance. Toca num dia para veres as horas, o sol e a lua.": "The Zambujeira do Mar tide table for the whole month, with high and low tide times. The number on each day is the <b>coefficient</b>, the strength of the tide on a scale of 20 to 120: the higher it is, the more the water rises and falls. The colour says the same at a glance. Tap a day to see the times, the sun and the moon.",
@@ -2871,5 +2871,6 @@
  "🧭 As duas etapas que passam pela Zambujeira, com distância, duração e dificuldade, e ligação direta à Rota Vicentina para ver os avisos de cada uma antes de sair": "🧭 The two stages that pass through Zambujeira, with distance, duration and difficulty, and a direct link to the Rota Vicentina to check the warnings for each before you set off",
  "🗺️ Mapa 3D alargado para sul até à Azenha do Mar, com a Praia da Amália, a casa de Amália Rodrigues e o velho moinho de água junto à ribeira, reunidos no menu Arredores": "🗺️ 3D map extended south to Azenha do Mar, with Praia da Amália, Amália Rodrigues's house and the old water mill by the stream, gathered in the Nearby menu",
  "Marés, coeficientes, fases da lua e horas de sol e lua para Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, conferidos de novo a 10 de dezembro com as marés de Sines. O mês inteiro e janeiro até dia 10 já vêm do Wisuki; de 11 a 31 de janeiro as marés são estimadas a partir das de Sines": "Tides, coefficients, moon phases and sun and moon times for Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, checked again on 10 December against the Sines tides. The whole month and January up to the 10th now come from Wisuki; from 11 to 31 January the tides are estimated from those at Sines",
- "velho": "velho"
+ "velho": "velho",
+ "Zambujeira · Tide &amp; Moon": "Zambujeira · Tide &amp; Moon"
 }

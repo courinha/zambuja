@@ -325,7 +325,7 @@ function main() {
   }
 
   // sitemap com as línguas
-  const alt = loc => ['pt-PT:/', ...Object.keys(LANGS).map(l => `${l}:/${l}`), 'x-default:/'].map(x => { const [hl, u] = x.split(':'); return `<xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${u}"/>`; }).join('');
+  const alt = loc => ['pt-PT:/', 'pt:/', ...Object.keys(LANGS).map(l => `${l}:/${l}`), 'x-default:/'].map(x => { const [hl, u] = x.split(':'); return `<xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${u}"/>`; }).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">` +
     ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${HOJE}</lastmod><changefreq>daily</changefreq>${alt()}</url>`).join('') + '</urlset>\n');
 

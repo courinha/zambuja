@@ -2872,5 +2872,6 @@
  "🗺️ Mapa 3D alargado para sul até à Azenha do Mar, com a Praia da Amália, a casa de Amália Rodrigues e o velho moinho de água junto à ribeira, reunidos no menu Arredores": "🗺️ 3D-Karte nach Süden bis Azenha do Mar erweitert, mit der Praia da Amália, dem Haus von Amália Rodrigues und der alten Wassermühle am Bach, gesammelt im Menü Umgebung",
  "Marés, coeficientes, fases da lua e horas de sol e lua para Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, conferidos de novo a 10 de dezembro com as marés de Sines. O mês inteiro e janeiro até dia 10 já vêm do Wisuki; de 11 a 31 de janeiro as marés são estimadas a partir das de Sines": "Gezeiten, Koeffizienten, Mondphasen sowie Sonnen- und Mondzeiten für Zambujeira do Mar: <a href=\"https://pt.wisuki.com/tide/2511/zambujeira-do-mar\">Wisuki</a>, am 10. Dezember erneut mit den Gezeiten von Sines abgeglichen. Der ganze Monat und der Januar bis zum 10. kommen jetzt von Wisuki; vom 11. bis 31. Januar sind die Gezeiten aus denen von Sines geschätzt",
  "velho": "velho",
- "Zambujeira · Tide &amp; Moon": "Zambujeira · Tide &amp; Moon"
+ "Zambujeira · Tide &amp; Moon": "Zambujeira · Tide &amp; Moon",
+ "<a href=\"mares\">Tábua de marés do mês</a><a href=\"pesca\">Pesca na Zambujeira</a><a href=\"trilho-dos-pescadores\">Trilho dos Pescadores</a>": "<a href=\"/de/gezeiten\">Gezeitentabelle des Monats</a><a href=\"/de/angeln\">Angeln in Zambujeira</a><a href=\"/de/fischerpfad\">Fischerpfad</a>"
 }

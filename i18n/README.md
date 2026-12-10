@@ -48,3 +48,19 @@ Na página principal (`/`), um script no `<head>` abre a língua guardada da úl
 ou a língua do aparelho (pt, en, de, fr; qualquer outra vai para inglês). Os motores de
 busca não são redirecionados. Nas páginas /en, /de e /fr não há redirecionamento.
 O seletor ao lado da data no cabeçalho e os links no rodapé guardam a escolha.
+
+## Páginas-guia (geradas)
+
+No fim de `node build.js` corre `i18n/paginas.js`, que escreve páginas leves, só com texto,
+para o Google indexar, nas 4 línguas:
+
+| Tema | PT | EN | DE | FR |
+|---|---|---|---|---|
+| Tábua de marés do mês | /mares | /en/tides | /de/gezeiten | /fr/marees |
+| Pesca (pesqueiros, espécies, regras, tamanhos) | /pesca | /en/fishing | /de/angeln | /fr/peche |
+| Trilho dos Pescadores | /trilho-dos-pescadores | /en/fishermens-trail | /de/fischerpfad | /fr/sentier-des-pecheurs |
+
+Os dados (marés, fases da lua, pesqueiros, espécies, regras, tamanhos) vêm dos scripts já
+traduzidos, por isso basta atualizar o português e correr o build. Os textos fixos destas
+páginas estão no objeto `T` de `paginas.js`. Entram no sitemap e no modo sem rede (`sw.js`).
+Nunca se editam os `.html` gerados à mão.

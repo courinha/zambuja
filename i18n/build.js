@@ -17,6 +17,7 @@
 'use strict';
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const acorn = require('acorn'), walk = require('acorn-walk');
+const PAG = require('./paginas.js');   // páginas-guia (marés, pesca, trilho) nas 4 línguas
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://zambujeira.pt';
@@ -324,15 +325,19 @@ function main() {
     report[lang] = { textos: seen.size, traduzidos: seen.size - falta.length, falta: falta.length };
   }
 
+  // páginas-guia geradas a partir dos dados já traduzidos
+  const guias = PAG.gerar();
+  console.log(`${guias.length} páginas-guia (marés, pesca, trilho)`);
+
   // sitemap com as línguas
   const alt = loc => ['pt-PT:/', 'pt:/', ...Object.keys(LANGS).map(l => `${l}:/${l}`), 'x-default:/'].map(x => { const [hl, u] = x.split(':'); return `<xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${u}"/>`; }).join('');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">` +
-    ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${HOJE}</lastmod><changefreq>daily</changefreq>${alt()}</url>`).join('') + '</urlset>\n');
+    ['/', ...Object.keys(LANGS).map(l => '/' + l)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${HOJE}</lastmod><changefreq>daily</changefreq>${alt()}</url>`).join('') + PAG.sitemap(HOJE) + '</urlset>\n');
 
   // service worker: versão nova sempre que algo muda; as páginas das outras línguas guardam-se quando são visitadas
   const sw = read('sw.js');
   const core = JSON.parse(sw.match(/CORE=(\[[\s\S]*?\]);/)[1]).filter(u => !/^\/(en|de|fr|ar-(en|de|fr))$/.test(u));
-  const pages = ['/', '/ar', ...Object.keys(LANGS).flatMap(l => [`/${l}`, `/ar-${l}`])];
+  const pages = ['/', '/ar', ...Object.keys(LANGS).flatMap(l => [`/${l}`, `/ar-${l}`]), ...PAG.caminhos()];
   const coreNew = [...new Set(['/', '/ar', ...core.filter(u => !pages.includes(u)).filter(u => !u.startsWith('/js/') || fs.existsSync(path.join(ROOT, u)))])];
   for (const p of PAGES) for (const f of jsFilesOf(read(p.src))) if (!coreNew.includes('/js/' + f)) coreNew.push('/js/' + f);
   const ver = hash8(coreNew.join() + Object.keys(LANGS).map(l => PAGES.map(p => read(p.out(l))).join()).join() + PAGES.map(p => read(p.src)).join());

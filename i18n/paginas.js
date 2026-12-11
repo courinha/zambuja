@@ -316,6 +316,33 @@ const forca = c => c == null ? '' : c >= 85 ? 'c4' : c >= 70 ? 'c3' : c >= 50 ? 
 const LUA = { nova: '🌑', qc: '🌓', cheia: '🌕', qm: '🌗' };
 const HOJE = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Lisbon' });
 
+// Letras de reserva com as medidas das do site: enquanto a Instrument Sans, a Bricolage e a Anton
+// descarregam, o texto ocupa o mesmo espaço e a página não salta quando a letra troca.
+// Larguras médias medidas no texto das páginas-guia (fontTools); A = Arial/Helvetica/Liberation, R = Roboto, D = DejaVu Sans.
+const LOCAIS = {
+  A: ['Arial', 'ArialMT', 'Helvetica', 'Liberation Sans', 'LiberationSans', 'Arimo'],
+  A7: ['Arial Bold', 'Arial-BoldMT', 'Helvetica Bold', 'Helvetica-Bold', 'Liberation Sans Bold', 'LiberationSans-Bold', 'Arimo Bold'],
+  R: ['Roboto', 'Roboto-Regular', 'Roboto Regular'],
+  R7: ['Roboto Bold', 'Roboto-Bold'],
+  D: ['DejaVu Sans', 'DejaVuSans'],
+  D7: ['DejaVu Sans Bold', 'DejaVuSans-Bold'],
+};
+// [família, peso, locais, size-adjust, ascent, descent] — ascent/descent já divididos pelo size-adjust
+const RESERVA = [
+  ['Instrument Sans A', 400, 'A', 99.5, 97.5, 25.1], ['Instrument Sans A', 700, 'A7', 96.8, 100.2, 25.8],
+  ['Instrument Sans R', 400, 'R', 100.6, 96.4, 24.8], ['Instrument Sans R', 700, 'R7', 101.7, 95.4, 24.6],
+  ['Instrument Sans D', 400, 'D', 87.9, 110.3, 28.4], ['Instrument Sans D', 700, 'D7', 80.7, 120.1, 31.0],
+  ['Bricolage A', 700, 'A7', 91.8, 101.3, 29.4], ['Bricolage R', 700, 'R7', 97.2, 95.7, 27.8], ['Bricolage D', 700, 'D7', 77.5, 120.0, 34.8],
+  ['Anton A', 400, 'A7', 70.1, 167.8, 46.9], ['Anton R', 400, 'R7', 75.7, 155.4, 43.5], ['Anton D', 400, 'D7', 63.7, 184.7, 51.7],
+];
+const FONTE_RESERVA = RESERVA.map(([f, w, l, sa, as, de]) =>
+  `@font-face{font-family:"${f}";font-weight:${w};src:${LOCAIS[l].map(n => `local("${n}")`).join(',')};size-adjust:${sa}%;ascent-override:${as}%;descent-override:${de}%;line-gap-override:0%}`).join('');
+const PILHA = {
+  texto: '"Instrument Sans","Instrument Sans A","Instrument Sans R","Instrument Sans D",system-ui,-apple-system,sans-serif',
+  titulo: '"Bricolage Grotesque","Bricolage A","Bricolage R","Bricolage D",sans-serif',
+  grande: 'Anton,"Anton A","Anton R","Anton D",Impact,sans-serif',
+};
+
 function fontFaces() {
   return (read('index.html').match(/@font-face\{[^}]*\}/g) || []).map(f => f.replace(/url\((?:\.\/)?fonts\//g, 'url(/fonts/')).join('');
 }
@@ -327,7 +354,7 @@ function icon() { const m = read('index.html').match(/<link rel="icon"[^>]*>/); 
 
 const CSS = `:root{--paper:#F3F4F1;--ink:#131E1C;--soft:#5A6764;--line:#DFE3DE;--sea:#0E585F;--sea-2:#6AA0A2;--sea-3:#B9D2D2;--sea-4:#E4EBEA;--accent:#F07529;--accent-bg:#FCEADF}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 ${PILHA.texto};-webkit-font-smoothing:antialiased}
 a{color:var(--sea)}a:hover{color:var(--accent)}
 .g-top{background:var(--sea);color:#fff}
 .g-in{max-width:980px;margin:0 auto;padding:0 20px}
@@ -337,10 +364,10 @@ a{color:var(--sea)}a:hover{color:var(--accent)}
 .g-nav{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 14px}.g-nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.86rem;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1)}.g-nav a:hover{background:rgba(255,255,255,.2);color:#fff}.g-nav a[aria-current]{background:#fff;color:var(--sea)}
 main{max-width:980px;margin:0 auto;padding:6px 20px 48px}
 .g-crumbs{font-size:.8rem;color:var(--soft);margin:18px 0 6px}.g-crumbs a{color:var(--soft)}
-h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;color:var(--sea);font-size:clamp(2rem,1.3rem + 3.2vw,3.3rem);line-height:1.04;letter-spacing:.004em;margin:4px 0 12px}
-h1 small{display:block;font-family:"Bricolage Grotesque",sans-serif;text-transform:none;color:var(--ink);font-size:.42em;letter-spacing:-.015em;margin-top:8px;font-weight:600}
-h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.45rem;line-height:1.2;letter-spacing:-.02em;margin:40px 0 10px}
-h3{font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem;margin:0 0 4px;letter-spacing:-.01em}
+h1{font-family:${PILHA.grande};font-weight:400;text-transform:uppercase;color:var(--sea);font-size:clamp(2rem,1.3rem + 3.2vw,3.3rem);line-height:1.04;letter-spacing:.004em;margin:4px 0 12px}
+h1 small{display:block;font-family:${PILHA.titulo};text-transform:none;color:var(--ink);font-size:.42em;letter-spacing:-.015em;margin-top:8px;font-weight:600}
+h2{font-family:${PILHA.titulo};font-weight:700;font-size:1.45rem;line-height:1.2;letter-spacing:-.02em;margin:40px 0 10px}
+h3{font-family:${PILHA.titulo};font-size:1.1rem;margin:0 0 4px;letter-spacing:-.01em}
 .g-lead{font-size:1.08rem;color:var(--soft);max-width:64ch;margin:0 0 6px}.g-upd{font-size:.82rem;color:var(--soft)}
 .g-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .g-today{margin:20px 0 6px;display:grid;gap:4px;border-color:var(--accent);background:linear-gradient(0deg,#fff,#fff) padding-box}
@@ -408,8 +435,8 @@ ${alt}
 <meta name="theme-color" content="#0E585F">
 ${icon()}
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/${(ff.match(/fonts\/(instrument-sans[^)]+\.woff2)/) || [])[1] || ''}" as="font" type="font/woff2" crossorigin>
-<style>${ff}${CSS}</style>
+${(ff.match(/fonts\/[a-z-]+\.[0-9a-f]+\.woff2/g) || []).sort((a, b) => (b.includes('instrument') - a.includes('instrument'))).map(f => `<link rel="preload" href="/${f}" as="font" type="font/woff2" crossorigin>`).join('\n')}
+<style>${ff}${FONTE_RESERVA}${CSS}</style>
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
 </head>
 <body>
